@@ -39,7 +39,7 @@ I Advised or co-advised the following interns.
 | Intern            | Institution                         | Internship Year | Outcome                              |
 | ----------------- | ----------------------------------- | --------------- | ------------------------------------ |
 | Fatima Elsheimy   | Yale University                     | 2026            | TBA                                  |
-| Dakai Kang        | UC Davis                            | 2025            | TBA                                  |
+| Dakai Kang        | UC Davis                            | 2025            | [Omakase](/papers/omakase.pdf)       |
 | Jianting Zhang    | Purdue University                   | 2025            | [Beluga](/papers/beluga.pdf)         |
 | Giulia Scaffino   | TU Wien                             | 2024            | [Sunfish](/papers/sunfish.pdf)       |
 | Grace Cimaszewski | Princeton University                | 2024            | Network simulator for Sui            |
