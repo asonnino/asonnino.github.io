@@ -718,5 +718,13 @@
     "date": 2026,
     "filename": "omakase.pdf",
     "code": ["https://github.com/asonnino/congestion_control"]
+  },
+  {
+    "category": "submission",
+    "title": "Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs",
+    "authors": "Alberto Sonnino, Lefteris Kokoris-Kogias",
+    "venue": "ArXiv Preprint",
+    "date": 2026,
+    "filename": "unison.pdf"
   }
 ]
