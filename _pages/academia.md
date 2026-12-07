@@ -83,6 +83,11 @@ I served in the following program committees:
 - VLDB: [2026](https://vldb.org/2026/officers.html), [2027](https://vldb.org/2027/officers.html)
 - WEB3SEC: [2022](https://www.acsac.org/2022/workshops/web3sec/WEB3SEC2022-CFP.pdf)
 
+<!-- Additional duties:
+- Vice Chair of Usenix Security 2027
+-->
+
+
 <!-- ### Teaching Assistant
 * UCL, Computer Security II (Graduate), 2019-2020
 * UCL, Introduction to Programming (Undergraduate), 2018-2019 -->
