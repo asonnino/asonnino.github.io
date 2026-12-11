@@ -12,6 +12,13 @@ GitHub Pages at https://sonnino.com. Local preview:
 - **Talks** are driven by `_data/talks.json`. The `slides` field resolves to
   `/slides/alberto-sonnino/<file>`; entries in `papers` resolve to `/papers/<file>`.
   Filenames must match disk exactly — typos become silent 404 links.
+- **Renaming a paper:** rename the PDF, update `filename`, and add the old name to
+  the entry's `aliases` list (e.g. `"aliases": ["unison.pdf"]`) so old links keep
+  working. Then run `python3 _scripts/aliases.py`: it creates the relative symlink
+  `papers/<alias> -> <filename>` (GitHub Pages ships it as a real copy) and keeps
+  the aliases out of `sitemap.xml` via a generated block in `_config.yml`. Never
+  edit those links or that block by hand; `python3 _scripts/aliases.py --check`
+  reports drift. Point chained renames straight at the current file.
 - Keep both JSON files **strict JSON** (no trailing commas). Jekyll's YAML parser
   tolerates them, but other tools choke.
 

@@ -58,6 +58,7 @@
     "venue": "IEEE International Conference on Telecommunications and Signal Processing (TSP)",
     "date": 2016,
     "filename": "qam-transmitter.pdf",
+    "aliases": ["figuli2016variable.pdf"],
     "code": "https://github.com/asonnino/fourier-transmitter"
   },
   {
@@ -66,7 +67,8 @@
     "authors": "Shalina Figuli, Peter Figuli, Alberto Sonnino, Jürgen Becker",
     "venue": "International Journal of Advances in Telecommunications, Electrotechnics, Signals and Systems (IJATES<sup>2</sup>)",
     "date": 2017,
-    "filename": "generic-qam-transmitter.pdf"
+    "filename": "generic-qam-transmitter.pdf",
+    "aliases": ["figuli2017generic.pdf"]
   },
   {
     "category": "report",
@@ -74,6 +76,7 @@
     "authors": "Mustafa Al-Bassam, Alberto Sonnino, Michał Król, Ioannis Psaras",
     "date": 2018,
     "filename": "airtnt.pdf",
+    "aliases": ["al2018airtnt.pdf"],
     "code": "https://github.com/asonnino/airtnt"
   },
   {
@@ -83,6 +86,7 @@
     "venue": "Network and Distributed System Security Symposium (NDSS)",
     "date": 2018,
     "filename": "chainspace.pdf",
+    "aliases": ["al2017chainspace.pdf"],
     "adoptions": ["Commercialized by Chainspace"],
     "code": "https://github.com/chainspace"
   },
@@ -92,7 +96,8 @@
     "authors": "Alberto Sonnino, Michał Król, Argyrios Tasiopoulos, Ioannis Psaras",
     "venue": "Workshop on Decentralized IoT Systems and Security (DISS)",
     "date": 2019,
-    "filename": "asterisk.pdf"
+    "filename": "asterisk.pdf",
+    "aliases": ["sonnino2019asterisk.pdf"]
   },
   {
     "category": "publication",
@@ -131,7 +136,8 @@
     "authors": "Michał Król, Alberto Sonnino, Mustafa Al-Bassam, Argyrios Tasiopoulos, Ioannis Psaras",
     "venue": "IEEE International Conference on Blockchain and Cryptocurrency (ICBC)",
     "date": 2019,
-    "filename": "pop.pdf"
+    "filename": "pop.pdf",
+    "aliases": ["krol2019proof.pdf"]
   },
   {
     "category": "publication",
@@ -139,7 +145,8 @@
     "authors": "Shehar Bano, Alberto Sonnino, Mustafa Al-Bassam, Sarah Azouvi, Patrick McCorry, Sarah Meiklejohn, George Danezis",
     "venue": "ACM Conference on Advances in Financial Technologies (AFT)",
     "date": 2019,
-    "filename": "sok-consensus.pdf"
+    "filename": "sok-consensus.pdf",
+    "aliases": ["bano2017consensus.pdf"]
   },
   {
     "category": "report",
@@ -158,6 +165,7 @@
     "venue": "IEEE European Symposium on Security and Privacy (EuroS&P)",
     "date": 2020,
     "filename": "byzcuit.pdf",
+    "aliases": ["sonnino2019replay.pdf"],
     "adoptions": ["Adopted by Chainspace"]
   },
   {
@@ -198,6 +206,7 @@
     "venue": "Financial Cryptography and Data Security (FC)",
     "date": 2021,
     "filename": "fraudproofs.pdf",
+    "aliases": ["al2018fraud.pdf"],
     "adoptions": ["Adopted by Ethereum 2.0", "Commercialized by Celestia"],
     "code": "https://github.com/asonnino/fraudproofs-prototype"
   },
@@ -273,6 +282,7 @@
     "venue": "Financial Cryptography and Data Security (FC)",
     "date": 2022,
     "filename": "carousel.pdf",
+    "aliases": ["leader-reputation.pdf"],
     "adoptions": ["Adopted by Diem", "Adopted by Aptos"],
     "code": "https://github.com/asonnino/hotstuff/tree/leader-reputation"
   },
@@ -390,6 +400,7 @@
     "venue": "Conference on Computer and Communications Security (CCS)",
     "date": 2024,
     "filename": "sui-lutris.pdf",
+    "aliases": ["sui.pdf", "sui-otter.pdf"],
     "adoptions": ["Commercialized by Sui"],
     "code": "https://github.com/asonnino/sui",
     "awards": ["Distinguished paper award"]
@@ -597,6 +608,7 @@
     "venue": "ArXiv Preprint",
     "date": 2025,
     "filename": "blue-bottle.pdf",
+    "aliases": ["bluebottle.pdf"],
     "code": "https://github.com/asonnino/mysticeti/tree/odontoceti"
   },
   {
@@ -725,6 +737,7 @@
     "authors": "Alberto Sonnino, Lefteris Kokoris-Kogias",
     "venue": "ArXiv Preprint",
     "date": 2026,
-    "filename": "canonifier.pdf"
+    "filename": "canonifier.pdf",
+    "aliases": ["unison.pdf"]
   }
 ]
