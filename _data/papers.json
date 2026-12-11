@@ -721,10 +721,10 @@
   },
   {
     "category": "submission",
-    "title": "Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs",
+    "title": "Canonifier: Byzantine Fault-Tolerant, Deterministic LLM Inference Across Heterogeneous GPUs",
     "authors": "Alberto Sonnino, Lefteris Kokoris-Kogias",
     "venue": "ArXiv Preprint",
     "date": 2026,
-    "filename": "unison.pdf"
+    "filename": "canonifier.pdf"
   }
 ]
