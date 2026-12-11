@@ -49,6 +49,7 @@
     "authors": "Alexander Spiegelman, Neil Giridharan, Alberto Sonnino, Lefteris Kokoris-Kogias",
     "date": 2022,
     "filename": "bullshark-simple.pdf",
+    "aliases": ["bullshark-part-sync.pdf"],
     "code": "https://github.com/asonnino/narwhal/tree/bullshark"
   },
   {
@@ -106,6 +107,7 @@
     "venue": "Network and Distributed System Security Symposium (NDSS)",
     "date": 2019,
     "filename": "coconut.pdf",
+    "aliases": ["sonnino2018coconut.pdf", "sonnino2019coconut.pdf"],
     "adoptions": [
       "Adpted by Ketl",
       "Adopted by Nym",
@@ -309,6 +311,7 @@
     "venue": "International Conference on Mathematics and Computers in Sciences and Industry (MCSI)",
     "date": 2022,
     "filename": "fmpc-theta.pdf",
+    "aliases": ["theta-mpc.pdf"],
     "code": "https://gist.github.com/asonnino/7d3abd570736d13bddf61fa429692983"
   },
   {

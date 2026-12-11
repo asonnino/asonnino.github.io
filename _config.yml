@@ -199,6 +199,10 @@ defaults:
     values:
       sitemap: false
   - scope:
+      path: "papers/bullshark-part-sync.pdf"
+    values:
+      sitemap: false
+  - scope:
       path: "papers/figuli2016variable.pdf"
     values:
       sitemap: false
@@ -215,7 +219,15 @@ defaults:
     values:
       sitemap: false
   - scope:
+      path: "papers/sonnino2018coconut.pdf"
+    values:
+      sitemap: false
+  - scope:
       path: "papers/sonnino2019asterisk.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "papers/sonnino2019coconut.pdf"
     values:
       sitemap: false
   - scope:
@@ -228,6 +240,10 @@ defaults:
       sitemap: false
   - scope:
       path: "papers/sui.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "papers/theta-mpc.pdf"
     values:
       sitemap: false
   - scope:

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Refuse a commit when paper aliases and their links in papers/ are out of sync.
+# Install: ln -s ../../_scripts/pre-commit .git/hooks/pre-commit
+exec python3 _scripts/aliases.py --check

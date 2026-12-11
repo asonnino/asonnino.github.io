@@ -18,7 +18,12 @@ GitHub Pages at https://sonnino.com. Local preview:
   `papers/<alias> -> <filename>` (GitHub Pages ships it as a real copy) and keeps
   the aliases out of `sitemap.xml` via a generated block in `_config.yml`. Never
   edit those links or that block by hand; `python3 _scripts/aliases.py --check`
-  reports drift. Point chained renames straight at the current file.
+  reports drift and runs as the pre-commit hook (`_scripts/pre-commit`, installed
+  with `ln -s ../../_scripts/pre-commit .git/hooks/pre-commit`). Point chained
+  renames straight at the current file. As a browser-only fallback, `_pages/404.md`
+  redirects `/papers/<name>` to the matching PDF (aliases first, then a
+  case-insensitive filename match, `.pdf` optional); it is compressed by the
+  `compress` layout, so its script must not use `//` comments.
 - Keep both JSON files **strict JSON** (no trailing commas). Jekyll's YAML parser
   tolerates them, but other tools choke.
 
