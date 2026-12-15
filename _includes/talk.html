@@ -8,7 +8,11 @@
     {% endif %}
 </h4>
 
-{% if talk.location and talk.date %}
+{% if talk.location and talk.academic_year %}
+<div class="archive__item-event">
+  {{ talk.location }}, {{ talk.academic_year }} academic year
+</div>
+{% elsif talk.location and talk.date %}
 <div class="archive__item-event">
   {{ talk.location }}, {{ talk.date }}
 </div>
